@@ -238,9 +238,6 @@ Open the notebook and execute the cells to reproduce the analysis and model eval
 - Evaluate models using cross-validation and additional metrics.
 - Explore more robust evaluation strategies to assess generalization.
 
-## Reference
-**Dataset:** [CIC-IDS2017 – Canadian Institute for Cybersecurity](https://www.unb.ca/cic/datasets/ids-2017.html)
-
 ---
 
 *Developed as a machine learning and network security project for educational and research purposes.*
